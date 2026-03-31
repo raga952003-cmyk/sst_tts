@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+openai-whisper
+torch
+gtts
+numpy
+requests
+deep-translator
+ffmpeg-python
